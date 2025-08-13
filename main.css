@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(232, 242, 245);
+    color:  rgb(4, 14, 75);
+}
+
+.content {
+    max-width: 1200px;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: rgb(4, 14, 75);
+    border-bottom: 2px solid #e7e7e7;
+}
+
+
+.navbar {
+    flex-grow: 1;
+    text-align: center;
+   
+}
+
+.nav-list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: inline-flex;
+}
+
+.nav-item {
+    margin: 0 15px;
+}
+
+.nav-item a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-item a:hover {
+    color:  rgb(182, 221, 233); 
+    
+}
+
+
+#accueil {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url('backgroung.jpeg') no-repeat left center;
+    background-size: 50%;
+    padding: 0 4%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    box-sizing: border-box;
+}
+
+.accueil-content {
+    width: 40%;
+    text-align: left;
+}
+
+.accueil-content h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    font-family: 'Baskerville', serif;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.accueil-content .blue {
+    color: #04144B; 
+}
+
+.accueil-content .black {
+    color: #000000; 
+}
+
+
+
+.introduction-section h2 {
+    font-size: 2.5em;
+    color: rgb(4, 14, 75);
+    text-align: center;
+}
+
+.introduction-section p {
+    font-size: 1.5em;
+    line-height: 1.6;
+    text-align: center;
+   
+}
+
+#health-tips {
+    background: rgb(232, 242, 245);
+    padding: 10px;
+    padding-bottom: 40px;
+    text-align: center;
+    border-radius: 8px;
+ 
+    margin: 20px;
+}
+
+#health-tips h2 {
+    font-size: 2.5em;
+    padding: 10px;
+    text-align: center;
+    color: rgb(4, 14, 75);
+}
+
+#health-tips ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#health-tips li {
+    font-size: 1.2em;
+    margin: 10px;
+    padding: 20px;
+    border-left: 5px solid rgb(4, 14, 75);
+    background: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px  rgb(4, 14, 75);
+}
+
+
+
+.top-products-section {
+ 
+    padding: 50px 20px;
+    text-align: center;
+    background-color: rgb(232, 242, 245);
+}
+
+.top-products-section h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color:rgb(4, 14, 75);
+}
+
+.product-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.product-item {
+    background-color: #f8f8f8;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+    width: 20%;
+    text-align: center;
+    transition: transform 0.3s ease;
+    box-shadow: 0 6px 9px rgb(4, 14, 75) ;
+}
+
+.product-item img {
+    max-width: 100%;
+    height: auto;
+}
+
+.product-item h3 {
+    font-size: 1.5em;
+    margin: 10px 0;
+}
+
+.product-item p {
+    font-size: 1em;
+    color:black;
+}
+
+.product-item:hover {
+    transform: scale(1.2);
+}
+
+.button {
+    text-align: center;
+    margin-top: 8px;
+}
+
+.discover-btn {
+    display: inline-block;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: rgb(4, 14, 75);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.discover-btn:hover {
+    background-color: rgb(182, 221, 233);
+}
+

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits - Pharmacie ANFA</title>
+    <link rel="stylesheet" href="main.css">
+    <style>
+
+.products-section {
+    padding: 50px 20px;
+    background-color: rgb(232, 242, 245);
+}
+
+
+.product-item {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 7px rgb(4, 14, 75) ;
+}
+
+.product-item img {
+    max-width: 100%;
+    height: auto;
+}
+
+.product-item h3 {
+    font-size: 1.4em;
+    margin: 15px 0 10px;
+    color: rgb(4, 14, 75);
+}
+
+.product-item p {
+    font-size: 1em;
+    color: black;
+}
+
+.product-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 16px rgb(4, 14, 75) ;
+}
+
+
+#search-form {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+    
+        }
+
+        #search-bar {
+            padding: 10px;
+            font-size: 16px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-right: 10px;
+        }
+        
+        #search-bar:focus {
+            border-color: rgb(4, 14, 75);
+            background-color: #fff;
+            outline: none;
+        }
+
+        #search-form button {
+            padding: 10px 20px;
+            font-size: 16px;
+            color: white;
+            background-color: rgb(4, 14, 75);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        #search-form button:hover {
+            background-color:rgb(182, 221, 233);
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        #no-results-message {
+            display: none;
+            text-align: center;
+            margin-top: 40px;
+            font-size: 1.2em;
+        }
+
+
+    </style>
+
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html">Accueil</a></li>
+                <li class="nav-item"><a href="produits.html" style="color: rgb(182, 221, 233)">Produits</a></li>
+                <li class="nav-item"><a href="ordonnances.html">Ordonnances</a></li>
+                <li class="nav-item"><a href="contact.html">Contact</a></li>
+            </ul>
+
+          
+       
+        </nav>
+    </header>
+    <br><br>
+ 
+    <form id="search-form">
+        <input type="text" id="search-bar" placeholder="Rechercher un produit..." required>
+        <button type="submit">Rechercher</button>
+    </form>
+
+    <div id="no-results-message" style="display: none; text-align: center; color: rgb(4, 14, 75); margin-top: 40px;">
+        Aucun produit trouvé
+    </div>
+    
+    <section id="products" class="products-section">
+        <div class="content">
+
+            <div class="product-grid">
+                
+                <div class="product-item">
+                    <img src="pro3.jpeg" alt="Amoxicilline">
+                    <h3>Amoxicilline</h3>
+                    <p>Antibiotique efficace pour traiter diverses infections bactériennes.</p>
+                </div>
+                
+                <div class="product-item">
+                    <img src="aspir.jpeg" alt="Aspirine">
+                    <h3>Aspirine</h3>
+                    <p>Utilisée pour soulager la douleur, réduire la fièvre et prévenir les caillots sanguins.</p>
+                </div>
+                
+                <div class="product-item">
+                    <img src="cit.jpeg" alt="Cétirizine">
+                    <h3>Cétirizine</h3>
+                    <p>Antihistaminique utilisé pour traiter les symptômes d'allergie.</p>
+                </div>
+                
+                <div class="product-item">
+                    <img src="diclo.jpeg" alt="Diclofénac">
+                    <h3>Diclofénac</h3>
+                    <p>Anti-inflammatoire utilisé pour traiter la douleur et l'inflammation.</p>
+                </div>
+
+                  <div class="product-item">
+                    <img src="pro2.jpeg" alt="Ibuprofène">
+                    <h3>Ibuprofène</h3>
+                    <p>Utilisé pour soulager la douleur et les inflammations.</p>
+                </div>
+
+                <div class="product-item">
+                    <img src="lor.jpeg" alt="Loratadine">
+                    <h3>Loratadine</h3>
+                    <p>Antihistaminique utilisé pour traiter les allergies.</p>
+                </div>
+                
+                <div class="product-item">
+                    <img src="mitf.jpeg" alt="Metformine">
+                    <h3>Metformine</h3>
+                    <p>Utilisée pour contrôler la glycémie chez les patients atteints de diabète de type 2.</p>
+                </div>
+
+                <div class="product-item">
+                    <img src="nife.jpeg" alt="Nifédipine">
+                    <h3>Nifédipine</h3>
+                    <p>Médicament utilisé pour traiter l'hypertension artérielle et les angines de poitrine.</p>
+                </div>
+
+                 <div class="product-item">
+                    <img src="pro4.jpeg" alt="Oméprazole">
+                    <h3>Oméprazole</h3>
+                    <p>Utilisé pour traiter le reflux acide et les ulcères d'estomac.</p>
+                </div>
+
+                <div class="product-item">
+                    <img src="pro1.jpeg" alt="Paracétamol">
+                    <h3>Paracétamol</h3>
+                    <p>Efficace pour soulager la douleur et réduire la fièvre.</p>
+                </div>
+
+                <div class="product-item">
+                    <img src="pred.jpeg" alt="Prednisolone">
+                    <h3>Prednisolone</h3>
+                    <p>Corticostéroïde utilisé pour traiter l'inflammation et les maladies auto-immunes.</p>
+                </div>
+                
+                <div class="product-item">
+                    <img src="rami.jpeg" alt="Ramipril">
+                    <h3>Ramipril</h3>
+                    <p>Inhibiteur de l'enzyme de conversion de l'angiotensine (IEC) utilisé pour traiter l'hypertension.</p>
+                </div>
+                
+                <div class="product-item">
+                    <img src="salbut.jpeg" alt="Salbutamol">
+                    <h3>Salbutamol</h3>
+                    <p>Bronchodilatateur utilisé pour traiter l'asthme et d'autres troubles respiratoires.</p>
+                </div>
+                
+                <div class="product-item">
+                    <img src="simvas.jpeg" alt="Simvastatine">
+                    <h3>Simvastatine</h3>
+                    <p>Utilisée pour réduire le cholestérol et prévenir les maladies cardiovasculaires.</p>
+                </div>
+                
+                <div class="product-item">
+                    <img src="spir.jpeg" alt="Spironolactone">
+                    <h3>Spironolactone</h3>
+                    <p>Diurétique utilisé pour traiter l'hypertension et les œdèmes.</p>
+                </div>
+                
+                <div class="product-item">
+                    <img src="vitaD.jpeg" alt="Vitamine D">
+                    <h3>Vitamine D</h3>
+                    <p>Utilisée pour prévenir et traiter les carences en vitamine D.</p>
+                </div>
+            </div>
+        </div>
+        <br><br>
+    </section>
+    <script>
+    document.getElementById('search-form').addEventListener('submit', function(event) {
+        event.preventDefault();
+        
+        let searchTerm = document.getElementById('search-bar').value.toLowerCase();
+        let products = document.querySelectorAll('.product-item');
+        let noResultsMessage = document.getElementById('no-results-message');
+        
+        let hasResults = false;
+    
+        products.forEach(function(product) {
+            let productName = product.querySelector('h3').textContent.toLowerCase();
+            
+            if (productName.includes(searchTerm)) {
+                product.style.display = 'block';
+                hasResults = true;
+            } else {
+                product.style.display = 'none';
+            }
+        });
+    
+        if (hasResults) {
+            noResultsMessage.style.display = 'none';
+        } else {
+            noResultsMessage.style.display = 'block';
+        }
+    });
+    </script>
+</body>    

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordonnances - Pharmacie ANFA</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="ordonnances.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html">Accueil</a></li>
+                <li class="nav-item"><a href="produits.html">Produits</a></li>
+                <li class="nav-item"><a href="ordonnances.html" style=" color: rgb(182, 221, 233)">Ordonnances</a></li>
+                <li class="nav-item"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <br><br>
+    <section id="ordonnance" class="ordonnance-section">
+        <div class="content">
+           
+            <p>Veuillez remplir le formulaire ci-dessous pour soumettre votre ordonnance en toute sécurité.</p>
+            <br>
+            <br>
+            <br>
+            <form action="submit_ordonnance.php" method="post" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" id="prenom" name="prenom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date_naissance">Date de naissance :</label>
+                    <input type="date" id="date_naissance" name="date_naissance" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telephone">Numéro de téléphone :</label>
+                    <input type="tel" id="telephone" name="telephone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresse email :</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="ordonnance">Téléchargez votre ordonnance :</label>
+                    <input type="file" id="ordonnance" name="ordonnance" accept="image/*,application/pdf" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="instructions">Instructions supplémentaires :</label>
+                    <textarea id="instructions" name="instructions" rows="4"></textarea>
+                </div>
+                <br><br><br>
+
+                <div class="form-group">
+                    <button type="submit">Soumettre l'Ordonnance</button>
+                </div>
+                
+            </form>
+        </div>
+    </section>
+    <br><br><br>
+</body>
+</html>
